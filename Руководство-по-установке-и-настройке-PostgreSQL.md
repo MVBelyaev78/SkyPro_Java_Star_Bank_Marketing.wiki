@@ -57,7 +57,7 @@
 
 1. Пароль суперпользователя postgres нельзя восстановить - сохраните / запишите его.
 
-### Итоговая структура:
+### Итоговая структура
 
 <img width="394" height="441" alt="pgadm" src="https://github.com/user-attachments/assets/bc536afc-3dcd-40b8-b617-5bb29a30771d" />
 
