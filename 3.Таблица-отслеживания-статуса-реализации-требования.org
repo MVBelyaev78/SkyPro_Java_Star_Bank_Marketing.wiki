@@ -1,7 +1,11 @@
+
+
 | ID требования  | Описание требования | GitHub Issue | Merge Request | Ветка
 |--|--|
 | 147f6a0f-3b91-413b-ab99-87f081d60d5a | Пользователь использует как минимум один продукт с типом DEBIT. – Пользователь не использует продукты с типом INVEST. – Сумма пополнений продуктов с типом SAVING больше 1000 ₽. |https://github.com/MVBelyaev78/SkyPro_Java_Star_Bank_Marketing/issues/48 |https://github.com/MVBelyaev78/SkyPro_Java_Star_Bank_Marketing/tree/invest500 |invest500
 |59efc529-2fff-41af-baff-90ccd7402925  | Пользователь использует как минимум один продукт с типом DEBIT. – Сумма пополнений по всем продуктам типа DEBIT больше или равна 50 000 ₽ ИЛИ сумма пополнений по всем продуктам типа SAVING больше или равна 50 000 ₽. – Сумма пополнений по всем продуктам типа DEBIT больше, чем сумма трат по всем продуктам типа DEBIT.|https://github.com/MVBelyaev78/SkyPro_Java_Star_Bank_Marketing/issues/47 |https://github.com/MVBelyaev78/SkyPro_Java_Star_Bank_Marketing/tree/gockinBranch | gockinBranch
 |ab138afb-f3ba-4a93-b74f-0fcee86d447f  |Пользователь не использует продукты с типом CREDIT. – Сумма пополнений по всем продуктам типа DEBIT больше, чем сумма трат по всем продуктам типа DEBIT. – Сумма трат по всем продуктам типа DEBIT больше, чем 100 000 ₽.|https://github.com/MVBelyaev78/SkyPro_Java_Star_Bank_Marketing/issues/49 | https://github.com/MVBelyaev78/SkyPro_Java_Star_Bank_Marketing/tree/elya |elya
 
+# MkDown
 
+ How to use MkDown Markdown Editor:
